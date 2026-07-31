@@ -1,4 +1,4 @@
-# 🚗 Banco de Pruebas Universal para Caracterización de Motores DC
+# Banco de Pruebas Universal para Caracterización de Motores DC
 
 Este proyecto consiste en un **banco de pruebas dinámico y estático** diseñado para la caracterización eléctrica, térmica y mecánica de motores de corriente continua (desde micromotores reductores hasta motores tipo RS-550 con un diámetro máximo de 50 mm). 
 
