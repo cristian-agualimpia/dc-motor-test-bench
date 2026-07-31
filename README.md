@@ -6,7 +6,7 @@ El sistema integra una estructura mecánica impresa en 3D con un mecanismo flota
 
 ---
 
-## 📸 Características Principales
+## Características Principales:
 
 * **Mordaza Universal Adaptable (hasta 50 mm Ø):** Mecanismo de prensa híbrido (PETG + TPU) que se amolda a diversas geometrías de motor sin dañarlos.
 * **Medición Directa de Torque Reacción:** Diseño de estator flotante en forma de "dona" con brazo de palanca hacia una celda de carga.
@@ -16,7 +16,7 @@ El sistema integra una estructura mecánica impresa en 3D con un mecanismo flota
 
 ---
 
-## 🛠️ Arquitectura del Sistema
+## Arquitectura del Sistema:
 
 ### 1. Diseño Mecánico y Estructura
 
@@ -65,17 +65,16 @@ El firmware del ESP32 lee constantemente la sonda NTC colocada sobre el motor. S
 
 ---
 
-## 💻 Aplicación MATLAB (Tiempo Real)
+## Aplicación MATLAB (Tiempo Real):
 
 Se desarrolló una interfaz gráfica (GUI) en **MATLAB App Designer** que se comunica vía Serial/UART con el ESP32:
 
 * **Visualización en Vivo:** Gráficas en tiempo real de Curva Torque vs. RPM, Consumo de Corriente ($I$), Voltaje ($V$) y Elevación de Temperatura ($^\circ\text{C}$).
 * **Control Espejo:** La app permite ejecutar las mismas acciones que los botones físicos (Inicio, Paro de Emergencia y Reset) directamente desde la computadora.
-* **Exportación de Datos:** Procesamiento de datos para cálculo de eficiencia ($\eta$), potencia mecánica de salida ($P_{out}$) y generación automática de reportes en formato `.csv` o `.mat`.
 
 ---
 
-## 🚀 Instrucciones de Uso Rápido
+## Instrucciones de Uso Rápido
 
 1. **Montaje:** Colocar el motor dentro de la mordaza de TPU, ajustar los tornillos laterales de apriete y alinear el eje al encoder mediante el acople flexible.
 2. **Conexión:** Alimentar la PCB con la fuente principal de 12V DC y conectar el ESP32 a la PC mediante USB.
